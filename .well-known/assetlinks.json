@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.barberia.raul",
+    "sha256_cert_fingerprints": ["F6:16:9B:5C:DC:B9:3E:07:35:29:CD:B8:80:E1:67:FF:49:4A:22:8C:57:67:EB:21:21:AC:FF:76:DD:D7:68:A7"]
+  }
+}]
